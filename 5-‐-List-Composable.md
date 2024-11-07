@@ -56,5 +56,5 @@ Implementei as funções onClick do Botão flutuante e dos itens da lista.
 ![Image1](https://github.com/user-attachments/assets/b516ccc5-faf1-44d4-b341-d006b876ec7f) 
 ![Image2](https://github.com/user-attachments/assets/658e29fc-b089-4bf7-a833-f320360bc2ab)
 
-## Responsável:
+## Responsável
 Leonardo Barros
