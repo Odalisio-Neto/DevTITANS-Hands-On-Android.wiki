@@ -1,6 +1,6 @@
 # Use o Scaffold para montar a estrutura da tela
 
-1. Primeiro fiz a estrutura da tela usando o Scaffold no arquivo: ..\screens\list.kt
+1. Primeiro fiz a estrutura da tela usando o Scaffold no arquivo: ..\screens\list\list.kt
 
 ```
 @OptIn(ExperimentalMaterial3Api::class)
@@ -38,3 +38,19 @@ fun ListView(
     }
 }
 ```
+2. Alterei a classe ..\screens\PlainTextApp.kt passando como parâmetro o appState para conseguir utilizar a navegação entre as telas.
+
+```
+composable<Screen.List>{
+            ListView(
+                appState = appState
+            )
+        }
+```
+
+3. Implementei as funções onClick do Botão flutuante e dos itens da lista.
+
+4. Aplicação rodando device físico:
+![Image1](https://github.com/user-attachments/assets/c3270903-8398-44ce-ba56-62a1a1ac340d)
+![Image2](https://github.com/user-attachments/assets/91da4563-ec8d-467f-a4dd-498de3a07b37)
+
