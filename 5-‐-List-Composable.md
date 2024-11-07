@@ -52,4 +52,4 @@ composable<Screen.List>{
 
 4. Aplicação rodando device físico:
 
-![Image1](https://github.com/user-attachments/assets/5ed7b469-7a2d-4190-a8ab-ae71124513da | width=100))
+![Image1](https://github.com/user-attachments/assets/5ed7b469-7a2d-4190-a8ab-ae71124513da | width=100)
