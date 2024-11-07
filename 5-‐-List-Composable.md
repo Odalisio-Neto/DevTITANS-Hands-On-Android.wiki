@@ -51,6 +51,5 @@ composable<Screen.List>{
 3. Implementei as funções onClick do Botão flutuante e dos itens da lista.
 
 4. Aplicação rodando device físico:
-![Image1](https://github.com/user-attachments/assets/c3270903-8398-44ce-ba56-62a1a1ac340d)
-![Image2](https://github.com/user-attachments/assets/91da4563-ec8d-467f-a4dd-498de3a07b37)
 
+![Image1](https://github.com/user-attachments/assets/5ed7b469-7a2d-4190-a8ab-ae71124513da | width=100))
