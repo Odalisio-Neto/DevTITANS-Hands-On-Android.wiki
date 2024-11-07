@@ -1,4 +1,4 @@
-## 1. Estrutura da tela
+## Estrutura da tela
 Montei usando o Scaffold no arquivo: ..\screens\list\list.kt
 
 ```
