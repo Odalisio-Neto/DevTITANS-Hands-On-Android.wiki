@@ -1,6 +1,7 @@
-3.1 - Preferencias ViewModel
+### 3.1 - Preferencias ViewModel
  - Foi adicionado integracao com as preferencias da activity para salvar de forma persistente na aplicacao, e ingtegrado na preferencesViewmodel para manter o estado salvo nas dependencias. Foi criada a singleton Preferenceshandler para guardar a instancia do Preferences e recuperar no PreferencesViewmodel.
-```class PreferencesViewModel @Inject constructor(
+```
+class PreferencesViewModel @Inject constructor(
     handle: SavedStateHandle,
 ) : ViewModel() {
     val preferences = PreferencesHandler.preferences!!
@@ -39,22 +40,26 @@ fun loadFromPreferences(preferences: SharedPreferences) :PreferencesState {
         preferences.getString("password", "123")!!,
         preferences.getBoolean("preencher", true),
     )
-}```
+}
+```
 
-3.2 - Preferencias Navegação
+### 3.2 - Preferencias Navegação
 Foi adicionada a entrada no Navhost em PlainTextApp.kt
 
-```composable<Screen.Preferences>() {
-            SettingsScreen(
-                navController = appState.navController,
-                viewModel=preferencesViewModel,
-            )
-        }```
+```
+composable<Screen.Preferences>() {
+      SettingsScreen(
+          navController = appState.navController,
+          viewModel=preferencesViewModel,
+      )
+}
+```
 
-3.3 - Preferencias Composable
+### 3.3 - Preferencias Composable
 Foi vinculado aos items a chamada ao viewModel para atualizar os estados, e tbm lido o estado do viewmodel para dar visibilidade do estado inicial no processo de edicao
 
-```@Composable
+```
+@Composable
 fun SettingsContent(modifier: Modifier = Modifier, viewModel: PreferencesViewModel) {
 //    println("==> settings: ${System.identityHashCode(viewModel)}")
     Column(
@@ -98,6 +103,7 @@ fun SettingsContent(modifier: Modifier = Modifier, viewModel: PreferencesViewMod
             }
         )
     }
-}```
+}
+```
 
 Membro responsavel: Felipe Vilhena
