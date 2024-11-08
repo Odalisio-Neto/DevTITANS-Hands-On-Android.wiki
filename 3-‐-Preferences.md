@@ -43,16 +43,17 @@ fun loadFromPreferences(preferences: SharedPreferences) :PreferencesState {
 
 3.2 - Preferencias Navegação
 Foi adicionada a entrada no Navhost em PlainTextApp.kt
-```
-composable<Screen.Preferences>() {
+
+```composable<Screen.Preferences>() {
             SettingsScreen(
                 navController = appState.navController,
                 viewModel=preferencesViewModel,
             )
-        }
-```
+        }```
+
 3.3 - Preferencias Composable
 Foi vinculado aos items a chamada ao viewModel para atualizar os estados, e tbm lido o estado do viewmodel para dar visibilidade do estado inicial no processo de edicao
+
 ```@Composable
 fun SettingsContent(modifier: Modifier = Modifier, viewModel: PreferencesViewModel) {
 //    println("==> settings: ${System.identityHashCode(viewModel)}")
